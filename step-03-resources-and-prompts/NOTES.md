@@ -42,4 +42,8 @@ Practice:
 
 ## Reflection
 
-(Three lines in your own words: what I learned, what was hard and how I got past it, what I will learn next on my own.)
+- What I learned: MCP has three basics tools are choosed by models and resources are choosed by us and app and prompts by the user.
+
+- What was hard: Was having some problem because chatgpt showed neither resources or prompts and claude showed the prompt but no note picker so this was a bit confusing.so I proved the resource in the MCP Inspector instead.
+
+- What i will learn next: How notes can belong to one user and importance of skills over MCP.
